@@ -20,6 +20,7 @@ export const skills: Skill[] = [
   { name: "Django", category: "backend", logo: "/skills/django.svg" },
   { name: "Symfony", category: "backend", logo: "/skills/symfony.svg" },
   { name: "FastAPI", category: "backend", logo: "/skills/fastapi.svg" },
+  { name: "Python", category: "backend", logo: "/skills/python.svg" },
   { name: "Solidity", category: "blockchain", logo: "/skills/solidity.svg" },
   { name: "Hardhat", category: "blockchain", logo: "/skills/hardhat.svg" },
   { name: "PyTorch", category: "ai", logo: "/skills/pytorch.svg" },
